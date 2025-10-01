@@ -1,0 +1,7 @@
+{
+  "name": "Gemini API 営業ロールプレイング",
+  "description": "Gemini API を活用した、AIとの音声会話による営業ロールプレイングのサンドボックスです。システムプロンプトやツールをカスタマイズして、様々なシナリオを試せます。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
